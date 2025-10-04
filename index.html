@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Liên Hệ</title>
+  <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+  <div class="container">
+    <form id="contactForm">
+      <h2>Đăng kí thành viên</h2>
+
+      <label for="name">Tên Của Bạn:</label>
+      <input type="text" id="name" name="name" placeholder="Nhập họ và tên" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Nhập email" required>
+
+      <label for="subject">Chủ đề:</label>
+      <select id="subject" name="subject">
+        <option value="">Chọn chủ đề</option>
+        <option value="support">Hỗ trợ</option>
+        <option value="feedback">Phản hồi</option>
+        <option value="other">Khác</option>
+      </select>
+
+      <label for="message">Nội dung:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Nhập nội dung"></textarea>
+
+      <div class="buttons">
+        <button type="submit">Gửi Phản Hồi</button>
+        <button type="reset">Xóa Form</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="./js/index.js"></script>
+</body>
+</html>
